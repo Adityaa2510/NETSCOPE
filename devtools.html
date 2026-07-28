@@ -1,0 +1,13 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>NetScope DevTools</title>
+  </head>
+  <body>
+    <!-- This page is never shown to the user. Chrome loads it once per
+         DevTools window because manifest.json's "devtools_page" points
+         here; its only job is to run devtools.ts and register our panel. -->
+    <script type="module" src="/src/devtools/devtools.ts"></script>
+  </body>
+</html>

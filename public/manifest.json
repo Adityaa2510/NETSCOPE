@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "NetScope – Browser Security & API Analyzer",
+  "version": "0.1.0",
+  "description": "Inspect and analyze your web application's own network activity for security misconfigurations, directly inside Chrome DevTools.",
+  "devtools_page": "devtools.html",
+  "background": {
+    "service_worker": "assets/background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "NetScope",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "permissions": ["storage"],
+  "minimum_chrome_version": "116"
+}
